@@ -1,0 +1,33 @@
+{
+  "name": "aria-visual-skills",
+  "version": "0.1.0",
+  "description": "为中文文章策划和生成正文配图、小红书封面与轮播视觉卡片。",
+  "author": {
+    "name": "Ali-Aria",
+    "url": "https://github.com/Ali-Aria"
+  },
+  "homepage": "https://github.com/Ali-Aria/aria-visual-skills",
+  "repository": "https://github.com/Ali-Aria/aria-visual-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "agent-skills",
+    "image-generation",
+    "illustrations",
+    "xiaohongshu",
+    "chinese-content"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Aria Visual Skills",
+    "shortDescription": "中文文章配图与小红书视觉卡片工作流",
+    "longDescription": "包含文章正文配图和小红书视觉卡片两个 Codex skill，可先规划视觉方案，也可调用内置 image_gen 生成图片。",
+    "developerName": "Ali-Aria",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "用 $editorial-illustrations 为这篇文章规划正文配图。",
+      "用 $xhs-visual-cards 把这篇文章设计成小红书封面和轮播图。"
+    ]
+  }
+}

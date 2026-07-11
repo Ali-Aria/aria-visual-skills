@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章正文配图"
+  short_description: "为中文文章策划并生成白底写实 3D 极简棚拍风格正文配图"
+  default_prompt: "使用 $editorial-illustrations 为这篇文章规划正文配图，并在我明确要求时生成图片。"
