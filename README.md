@@ -29,6 +29,13 @@ codex plugin add aria-visual-skills@aria-visual-skills
 https://github.com/Ali-Aria/aria-visual-skills/tree/main/plugins/aria-visual-skills/skills/editorial-illustrations
 ```
 
+以及
+
+```text
+用 $skill-installer 安装这个 skill：
+https://github.com/Ali-Aria/aria-visual-skills/tree/main/plugins/aria-visual-skills/skills/xhs-visual-cards
+```
+
 ## 调用方式
 
 在 Codex CLI 或 IDE 中输入 `$` 选择 skill，或直接在提示词里写出 skill 名称。显式调用最稳定；不写名称时，Codex 也可以根据任务与 `description` 自动匹配。
