@@ -38,13 +38,13 @@ https://github.com/Ali-Aria/aria-visual-skills/tree/main/plugins/aria-visual-ski
 只做配图规划，不生成图片：
 
 ```text
-$editorial-illustrations 阅读这篇 Markdown，为它规划 3 张正文配图。先给插入位置、认知锚点、场景隐喻和构图，不要生成图片。
+$editorial-illustrations 阅读这篇 Markdown，为它规划配图，不要生成图片。
 ```
 
 直接生成整组配图：
 
 ```text
-$editorial-illustrations 为这篇文章生成 3 张 16:9 白底写实 3D 正文配图，保持同一组视觉气质。
+$editorial-illustrations 为这篇文章生成配图。
 ```
 
 只为一个概念生成一张图：
@@ -64,13 +64,13 @@ $editorial-illustrations 修改这张配图：删掉错误文字，保留原构�
 只写内容与逐页脚本：
 
 ```text
-$xhs-visual-cards 把这篇文章拆成 1 张封面和 5 张轮播卡，先给标题、正文、标签和逐页视觉脚本，不要生成图片。
+$xhs-visual-cards 为这篇笔记生成小红书脚本，不要生成图片。
 ```
 
 只生成封面：
 
 ```text
-$xhs-visual-cards 为这篇笔记生成一张完整 3:4 小红书封面，白底、手绘信息卡、无人物。
+$xhs-visual-cards 为这篇笔记生成小红书图片。
 ```
 
 生成完整轮播：
