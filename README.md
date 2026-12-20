@@ -117,7 +117,7 @@ codex plugin add aria-visual-skills@aria-visual-skills
 
 ## 来源与致谢
 
-`editorial-illustrations` 基于 Ian 的 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 二次开发，并在视觉方向、构图规则、工作流与提示词规范上进行了调整。原项目同样采用 MIT License，完整归属信息见 [NOTICE.md](NOTICE.md)。
+`editorial-illustrations` 基于 Ian 的 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 二次开发，并在视觉方向、构图规则、工作流与提示词规范上进行了调整。原项目保留 MIT 许可，完整归属信息见 [NOTICE.md](NOTICE.md)。
 
 `xhs-visual-cards` 不属于该项目的衍生作品。
 
@@ -127,4 +127,4 @@ codex plugin add aria-visual-skills@aria-visual-skills
 
 ## License
 
-[MIT License](LICENSE)
+Ali-Aria 的原创内容和修改部分采用 [MIT + NO CLAUDE 许可（MITNC-1.0）](LICENSE)。Ian 的原作仍适用 [MIT 许可](NOTICE.md)。
